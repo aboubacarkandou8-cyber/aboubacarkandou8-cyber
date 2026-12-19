@@ -1,16 +1,16 @@
-## Hi there 👋
+# Salut, moi c’est Tēmpa 👋
 
-<!--
-**aboubacarkandou8-cyber/aboubacarkandou8-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant en Belgique, passionné de cybersécurité. J’apprends en pratiquant : labs, défis et notes publiques.
 
-Here are some ideas to get you started:
+## 🔐 Ce que j’apprends en ce moment
+- Sécurité des applications web (XSS, injections)
+- Active Directory et failles Windows (ZeroLogon, CVE-2020-1472)
+- TryHackMe et Root-Me, room après room
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧪 Mon laboratoire
+- [xss-learning-lab](https://github.com/aboubacarkandou8-cyber/xss-learning-lab) : mes exercices de cybersécurité éthique et mes notes d’apprentissage
+
+## 🎯 Mon objectif
+Progresser chaque semaine et construire, pas à pas, les compétences d’un futur professionnel de la cybersécurité.
+
+> Tous mes tests sont réalisés en local ou sur des plateformes d’entraînement autorisées.
